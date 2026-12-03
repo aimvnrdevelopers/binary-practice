@@ -30,7 +30,7 @@ Next release: 1.2.0 (build 5). Its changes are in section 13 and are **not** cop
 
 - **Platform:** Android only (Google Play). No iOS or web version.
 - **Price:** Free to download and play. Shows ads through Google AdMob.
-- **Optional subscription:** **Go Ad-Free** (monthly or yearly plan). Prices are set and shown by Google Play. **Never write a price on any page.** Details in section 9.
+- **Optional subscription:** **Go Ad-Free** (monthly or yearly plan). Price in India on Google Play: **₹49 per month** and **₹499 per year**. Other countries can differ, and Google Play always shows the exact price before the player subscribes. Pages may show only these two India prices (they are also in config.yml as `price_monthly` and `price_yearly`; change both when Play Console changes). Details in section 9.
 - **Other in-app purchases:** none. Go Ad-Free is the only purchase.
 - **Account or sign-in:** Not needed. There are no accounts.
 - **Own servers:** None. The app has no backend of its own.
@@ -205,7 +205,7 @@ This is the Multi Player of version 1.0.
 
 ## 9. Go Ad-Free (optional subscription)
 
-- **What it is:** one subscription with two plans, **monthly** and **yearly**. Prices come from Google Play and are never written in the app text or on pages.
+- **What it is:** one subscription with two plans, **monthly** and **yearly**. Price in India: **₹49 per month** or **₹499 per year**. The app shows the price from Google Play in its own Go Ad-Free sheet, in the player's country and currency. Pages say "in India" and tell the reader that prices can differ in other countries.
 - **What it removes:** all ads. No banner, native, full-screen or app-open ads, and no ad requests at all.
 - **What it gives:** every Vs Computer level open early (section 4.4). Revive in Per Question 10s and +15 seconds in Minute Challenge are given at once, with no video to watch. The Training checkpoint has no ad.
 - **If it ends:** Vs Computer levels the player completed stay open, the others lock again. Ads come back.
@@ -232,10 +232,10 @@ This is the Multi Player of version 1.0.
 Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal.
 
 **Is it free?**
-Yes. It is free to download and play, and it shows ads through Google AdMob. An optional subscription called Go Ad-Free removes the ads.
+Yes. It is free to download and play, and it shows ads through Google AdMob. An optional subscription called Go Ad-Free removes the ads. In India it costs ₹49 per month or ₹499 per year, and prices can differ in other countries.
 
 **Is there a subscription?**
-Only an optional one. Go Ad-Free is a monthly or yearly subscription that removes all ads and opens every Vs Computer level early. The game itself is fully playable without it.
+Only an optional one. Go Ad-Free is a monthly or yearly subscription that removes all ads and opens every Vs Computer level early. In India it costs ₹49 per month or ₹499 per year, and Google Play shows the exact price before you subscribe. The game itself is fully playable without it.
 
 **What does Go Ad-Free do?**
 It removes all ads, opens every Vs Computer level early, and gives revive and extra time at once without a video. You can manage or cancel it in your Google Play account, and restore it from the Go Ad-Free sheet.

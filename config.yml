@@ -31,3 +31,9 @@ bing_site_verification: ""
 
 # Shown on pages and in the sitemap. Update at every release.
 last_updated: 2026-12-02
+
+# Go Ad-Free prices as listed on Google Play in India. Keep equal to FACTS.md
+# (sections 2 and 9). These are the only prices the check lets a page show.
+# When Play Console changes a price, change it here and in FACTS.md, then rebuild.
+price_monthly: "₹49"
+price_yearly: "₹499"

@@ -63,7 +63,7 @@ From the result screen you can play again or go home.
 
 ## Go Ad-Free
 
-**Go Ad-Free** is an optional subscription with a monthly and a yearly plan. Google Play shows the price. It removes all ads, opens every [Vs Computer](/modes/vs-computer/) level early, and gives you revive and extra time at once without a video. You can manage or cancel it in your Google Play account, and restore it from the Go Ad-Free sheet. Every mode works without it.
+**Go Ad-Free** is an optional subscription with a monthly and a yearly plan. In India, Google Play lists it at {{ site.price_monthly }} per month or {{ site.price_yearly }} per year. Prices can differ in other countries, and Google Play shows the exact price before you subscribe. It removes all ads, opens every [Vs Computer](/modes/vs-computer/) level early, and gives you revive and extra time at once without a video. You can manage or cancel it in your Google Play account, and restore it from the Go Ad-Free sheet. Every mode works without it.
 
 ## Good to know
 

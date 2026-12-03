@@ -1,9 +1,9 @@
 - q: What is Binary Practice?
   a: Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal. You see a number in one number system and type it in another, with timed games, a no-timer Training mode, a race against a bot called Vs Computer and a two-player mode on one phone.
 - q: Is Binary Practice free?
-  a: Yes. Binary Practice is free to download and play, and it shows ads through Google AdMob. An optional subscription called Go Ad-Free removes the ads. Every mode works without it. There are no other in-app purchases.
+  a: Yes. Binary Practice is free to download and play, and it shows ads through Google AdMob. An optional subscription called Go Ad-Free removes the ads. In India it costs {{ site.price_monthly }} per month or {{ site.price_yearly }} per year, and prices can differ in other countries. Every mode works without it. There are no other in-app purchases.
 - q: Is there a subscription?
-  a: Only an optional one. Go Ad-Free is a monthly or yearly subscription that removes all ads and opens every Vs Computer level early. Google Play shows the price. The game itself is fully playable without it.
+  a: Only an optional one. Go Ad-Free is a monthly or yearly subscription that removes all ads and opens every Vs Computer level early. In India it costs {{ site.price_monthly }} per month or {{ site.price_yearly }} per year. Prices can differ in other countries, and Google Play shows the exact price before you subscribe. The game itself is fully playable without it.
 - q: What does Go Ad-Free do?
   a: Go Ad-Free removes all ads, opens every Vs Computer level early, and gives you revive in Per Question 10s and extra time in Minute Challenge at once, without a video. The Training checkpoint has no ad either.
 - q: How do I cancel or restore Go Ad-Free?

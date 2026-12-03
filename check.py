@@ -30,7 +30,8 @@ FORBIDDEN = [
     "portrait and landscape",
 ]
 
-# Prices are set and shown by Google Play. They must never be written on a page.
+# Prices are set and shown by Google Play. A page may show only the India prices
+# listed in config.yml (price_monthly, price_yearly), which must also be in FACTS.md.
 PRICE_PATTERN = re.compile(
     r"[$€£₹]\s?\d|\b(?:USD|INR|EUR)\s?\d|\d\s?(?:USD|INR|EUR|rupees|dollars)\b",
     re.IGNORECASE,
@@ -70,6 +71,10 @@ def facts_problems(site):
 
     for key in ["name", "developer", "email", "package", "play_url", "privacy_url", "site_url"]:
         if str(site[key]) not in facts:
+            problems.append(f"FACTS.md does not contain config.yml {key}: {site[key]}")
+
+    for key in ["price_monthly", "price_yearly"]:
+        if site.get(key) and str(site[key]) not in facts:
             problems.append(f"FACTS.md does not contain config.yml {key}: {site[key]}")
 
     left = facts.count("[CONFIRM]")
@@ -123,10 +128,13 @@ def run():
         for bad in FORBIDDEN:
             if bad.lower() in lowered:
                 problems.append(f"{label}: forbidden text {bad!r}")
+        for allowed in (site.get("price_monthly"), site.get("price_yearly")):
+            if allowed:
+                text = text.replace(str(allowed), "")
         price = PRICE_PATTERN.search(text)
         if price:
             problems.append(f"{label}: a price is written on the page ({price.group(0)!r}); "
-                            "prices come from Google Play only")
+                            "only the prices in config.yml may be written on a page")
 
     titles, descs = {}, {}
     for f, (text, doc) in docs.items():

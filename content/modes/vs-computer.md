@@ -49,7 +49,7 @@ GLORY is the special last level. It has no points bar. You choose the conversion
 
 ## Go Ad-Free and the levels
 
-**Go Ad-Free** is an optional subscription. With it every Vs Computer level is open at once, GLORY included, and all ads are removed. If the subscription ends, levels you completed stay open and the others lock again. The game is fully playable without it. See the [FAQ](/faq/).
+**Go Ad-Free** is an optional subscription. With it every Vs Computer level is open at once, GLORY included, and all ads are removed. If the subscription ends, levels you completed stay open and the others lock again. The game is fully playable without it. In India it costs {{ site.price_monthly }} per month or {{ site.price_yearly }} per year, and prices can differ in other countries. See the [FAQ](/faq/).
 
 ## Rules at a glance
 

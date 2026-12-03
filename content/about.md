@@ -25,7 +25,7 @@ Questions, ideas or problems? Write to [{{ site.email }}](mailto:{{ site.email }
 | Item | Detail |
 |---|---|
 | Platform | Android |
-| Price | Free, with ads (Google AdMob). An optional Go Ad-Free subscription removes the ads |
+| Price | Free, with ads (Google AdMob). An optional Go Ad-Free subscription removes the ads ({{ site.price_monthly }} per month or {{ site.price_yearly }} per year in India) |
 | Account needed | No |
 | Works offline | Yes, ads need internet |
 | Language | English |

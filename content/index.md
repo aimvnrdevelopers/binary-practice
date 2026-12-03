@@ -38,7 +38,7 @@ Read the full guide on [how it works](/how-it-works/).
 
 ## Free, offline and no account
 
-- Free to download, with ads through Google AdMob. An optional subscription, Go Ad-Free, removes the ads and opens every Vs Computer level early.
+- Free to download, with ads through Google AdMob. An optional subscription, Go Ad-Free, removes the ads and opens every Vs Computer level early. In India it costs {{ site.price_monthly }} per month or {{ site.price_yearly }} per year, and prices can differ in other countries.
 - No account, no sign-in, no online leaderboards.
 - The questions are made on your phone, so games work offline.
 - Android only for now, in English.

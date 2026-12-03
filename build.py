@@ -247,8 +247,10 @@ def build():
     base = site["base_path"].rstrip("/")
     site["site_url"] = site["site_url"].rstrip("/")
     faq = load_yaml(ROOT / "data" / "faq.yml")
+    answer_env = Environment(autoescape=False)
     for q in faq:
         q["id"] = slugify(q["q"])[:60]
+        q["a"] = answer_env.from_string(q["a"]).render(site=site)
 
     pages = load_pages(site)
     env = Environment(loader=FileSystemLoader(str(ROOT / "templates")), autoescape=True)
