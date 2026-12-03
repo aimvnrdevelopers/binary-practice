@@ -1,0 +1,42 @@
+# Binary Practice
+
+> Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal.
+
+Android only. Free, with ads (Google AdMob). An optional subscription, Go Ad-Free, removes the ads. No account. English.
+
+## Start here
+- [Binary Practice](https://aimvnrdevelopers.github.io/binary-practice/): Binary Practice is a free Android game to practice binary, octal, decimal and hexadecimal conversions. Timed games, Training, Vs Computer and Vs Friend. No account.
+- [How Binary Practice works](https://aimvnrdevelopers.github.io/binary-practice/how-it-works/): How Binary Practice works, step by step. Choose a game, convert the number with the keypad, and read your score, first attempt, accuracy and best streak.
+- [Frequently asked questions](https://aimvnrdevelopers.github.io/binary-practice/faq/): Answers to common questions about Binary Practice. Price, Go Ad-Free, ads, offline play, game modes, Vs Computer, scoring, Training, privacy and contact.
+- [About Binary Practice and contact](https://aimvnrdevelopers.github.io/binary-practice/about/): About the Binary Practice Android app and its developer AIM-VNR. Contact email, Google Play link and privacy policy.
+
+## Game modes
+- [Per Question 10s](https://aimvnrdevelopers.github.io/binary-practice/modes/per-question-10s/): Beat a 10-second clock on every question.
+- [Minute Challenge](https://aimvnrdevelopers.github.io/binary-practice/modes/minute-challenge/): Score as much as you can in 60 seconds.
+- [Questions Challenge](https://aimvnrdevelopers.github.io/binary-practice/modes/questions-challenge/): Answer 10, 20 or 50 questions and see your accuracy.
+- [No Rules](https://aimvnrdevelopers.github.io/binary-practice/modes/no-rules/): No timer and no limit. Stop when you like.
+- [Training](https://aimvnrdevelopers.github.io/binary-practice/modes/training/): Practise exactly what you choose, with no timer.
+- [Multi Player](https://aimvnrdevelopers.github.io/binary-practice/modes/multi-player/): Race a bot level by level, or play a friend on one phone.
+- [Vs Computer](https://aimvnrdevelopers.github.io/binary-practice/modes/vs-computer/): Race a bot for two minutes and climb six levels, from Grasshopper to GLORY.
+- [Vs Friend](https://aimvnrdevelopers.github.io/binary-practice/modes/vs-friend/): Two players, one phone, a tug-of-war on the same questions.
+
+## Learn number-system conversions
+- [Number systems explained for beginners](https://aimvnrdevelopers.github.io/binary-practice/learn/number-systems-explained/): What the four number systems are, with a 0 to 15 table.
+- [How to convert binary to decimal](https://aimvnrdevelopers.github.io/binary-practice/learn/binary-to-decimal/): Add up the place values of every 1.
+- [How to convert decimal to binary](https://aimvnrdevelopers.github.io/binary-practice/learn/decimal-to-binary/): Divide by 2 again and again and read the remainders upwards.
+- [How to convert binary to hexadecimal](https://aimvnrdevelopers.github.io/binary-practice/learn/binary-to-hex/): Group the bits in fours and write one hex digit for each group.
+- [How to convert hexadecimal to binary](https://aimvnrdevelopers.github.io/binary-practice/learn/hex-to-binary/): Write each hex digit as four bits.
+- [Converting between octal and binary](https://aimvnrdevelopers.github.io/binary-practice/learn/octal-and-binary/): One octal digit is exactly three bits.
+- [Powers of two table](https://aimvnrdevelopers.github.io/binary-practice/learn/powers-of-two/): 2^0 to 2^16 in decimal and hex.
+
+## Blog
+- [A 10-minute daily plan for binary conversions](https://aimvnrdevelopers.github.io/binary-practice/blog/ten-minute-practice-plan/): Warm up, drill one conversion, then test yourself.
+
+## Reference
+- [Number system glossary](https://aimvnrdevelopers.github.io/binary-practice/glossary/): Plain-language definitions of binary, octal, decimal, hexadecimal, bit, nibble, byte, base, radix, digit, place value and leading zero.
+- [Changelog](https://aimvnrdevelopers.github.io/binary-practice/changelog/): Version history of the Binary Practice Android app. What is new in the latest update and what the first release included.
+
+## Links
+- Google Play: https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice
+- Privacy policy: https://aimvnrdevelopers.github.io/aim-vnr-legal/binary-practice/privacy-policy.html
+- Contact: aimvnr.developers@gmail.com

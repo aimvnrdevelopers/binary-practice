@@ -1,0 +1,33 @@
+# Site settings. Change here, then run: python build.py
+name: Binary Practice
+tagline: Free Android game to practice binary, octal, decimal and hex conversions
+definition: >-
+  Binary Practice is a free Android game to practice converting numbers
+  between binary, octal, decimal and hexadecimal.
+
+# Where the site lives. For a project site on GitHub Pages the address is
+# https://<account>.github.io/<repo>/ . With a custom domain set
+# site_url: https://yourdomain.com  and  base_path: ""
+site_url: https://aimvnrdevelopers.github.io/binary-practice
+base_path: /binary-practice
+
+play_url: https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice
+package: in.aimvnr.binary_practice
+developer: AIM-VNR
+email: aimvnr.developers@gmail.com
+privacy_url: https://aimvnrdevelopers.github.io/aim-vnr-legal/binary-practice/privacy-policy.html
+
+# The app version that is live on Google Play. Keep these equal to FACTS.md
+# and to the latest entry in content/changelog.md (the check fails if not).
+app_version: "1.1.0"
+app_build: 4
+# The date this version went live on Google Play, as YYYY-MM-DD.
+release_date: 2026-11-28
+
+# Search engine ownership tags. Leave empty until Google Search Console or Bing
+# Webmaster Tools gives you the content value of its HTML tag, then paste it here.
+google_site_verification: ""
+bing_site_verification: ""
+
+# Shown on pages and in the sitemap. Update at every release.
+last_updated: 2026-12-02

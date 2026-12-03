@@ -1,0 +1,70 @@
+- q: What is Binary Practice?
+  a: Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal. You see a number in one number system and type it in another, with timed games, a no-timer Training mode, a race against a bot called Vs Computer and a two-player mode on one phone.
+- q: Is Binary Practice free?
+  a: Yes. Binary Practice is free to download and play, and it shows ads through Google AdMob. An optional subscription called Go Ad-Free removes the ads. Every mode works without it. There are no other in-app purchases.
+- q: Is there a subscription?
+  a: Only an optional one. Go Ad-Free is a monthly or yearly subscription that removes all ads and opens every Vs Computer level early. Google Play shows the price. The game itself is fully playable without it.
+- q: What does Go Ad-Free do?
+  a: Go Ad-Free removes all ads, opens every Vs Computer level early, and gives you revive in Per Question 10s and extra time in Minute Challenge at once, without a video. The Training checkpoint has no ad either.
+- q: How do I cancel or restore Go Ad-Free?
+  a: Manage or cancel the subscription in your Google Play account. The Go Ad-Free sheet in the app has a Manage subscription link and a Restore purchases button for when you reinstall the app or change phones.
+- q: What happens if my Go Ad-Free subscription ends?
+  a: Ads come back. Vs Computer levels you have completed stay open, and the levels you have not completed lock again.
+- q: Is Binary Practice available for iPhone or on the web?
+  a: No. Binary Practice is Android only for now. You can get it on Google Play. There is no iOS or web version at the moment.
+- q: Do I need an account or to sign in?
+  a: No. Binary Practice has no accounts, no sign-in and no online leaderboards.
+- q: Does Binary Practice work offline?
+  a: Yes. The questions are made on your phone, so you can play without an internet connection. Ads, the consent form and purchases need internet, and ads simply do not show when you are offline.
+- q: Which number systems and conversions does it cover?
+  a: Binary (base 2), octal (base 8), decimal (base 10) and hexadecimal (base 16). Every direction between two different systems is covered, 12 conversions in all, for example binary to hex, hex to decimal and decimal to binary.
+- q: What game modes does Binary Practice have?
+  a: Single Player has four games, Per Question 10s, Minute Challenge, Questions Challenge and No Rules. There is also Training, where you choose exactly what to practise, and Multi Player, which has two options, Vs Computer and Vs Friend.
+- q: What is Vs Computer?
+  a: Vs Computer is a two-minute race against a bot. You and the bot get the same questions in the same order, and whoever solves more wins. You climb six levels, Grasshopper, Lizard, Octopus, Raccoon, Yellow Baboon and the special level GLORY.
+- q: How do I unlock the Vs Computer levels?
+  a: Grasshopper is open from the start. Fill the 100-point bar of a level to complete it, and the next level opens. GLORY opens when the first five levels are completed. Go Ad-Free opens every level at once.
+- q: How do the Vs Computer points bars work?
+  a: A win adds points for every question you solved, a draw adds half and a loss adds nothing. One game adds at most 50 points, so every level needs at least two games before its bar of 100 is full.
+- q: What is GLORY?
+  a: GLORY is the last and special Vs Computer level. It has no points bar. You choose the conversions and the number range yourself, as in Training, and you face the strongest bot. The picture of the level is a skull.
+- q: What is Vs Friend?
+  a: Vs Friend is the two-player mode on one phone. You put the phone between you and race on the same questions in a tug-of-war. You win by getting 5 correct answers ahead of the other player. It is not online multiplayer.
+- q: What is the difference between Training and the other modes?
+  a: Training has no timer and saves no score. You choose the conversions, the level and even your own number range. The four Single Player games are scored and save your best score on your phone.
+- q: How many questions are in Questions Challenge?
+  a: You choose 10, 20 or 50 questions. There is no time limit. A stopwatch runs while you play and your total time is shown on the result screen for information.
+- q: What does "First attempt 8/10" mean on the result screen?
+  a: It means you answered 8 of the 10 questions correctly on your first try. The number after the slash is the number of questions in the game.
+- q: How is accuracy calculated?
+  a: Accuracy is the percentage of questions you answered correctly on the first attempt.
+- q: What is Best streak?
+  a: Best streak is the most questions you answered correctly on the first attempt in a row. A mistake ends the streak.
+- q: What happens in Per Question 10s if I type a wrong digit?
+  a: The answer field turns red and the clock keeps running. Fix it with Backspace. The game ends only when a question runs out of time, and you may then be offered a video to continue once per game.
+- q: What happens at a Training checkpoint?
+  a: Every 35 questions, Training shows a checkpoint with your accuracy for the last block and for the whole session. To carry on, tap Watch ad to continue. When no ad is ready, or you have Go Ad-Free, the button is a plain Continue. You can also stop the session at any time.
+- q: Do I have to watch ads to play?
+  a: No. Rewarded videos are the only ads you choose to watch. They can give you the same question again in Per Question 10s, 15 extra seconds in Minute Challenge, or let you continue past a Training checkpoint. Banner, native and between-game ads appear unless you have Go Ad-Free, and none of them show while you are playing a game.
+- q: Does Binary Practice have multiplayer?
+  a: Yes, locally. Vs Friend is for two players on one phone, and Vs Computer is one player against a bot. There is no online multiplayer.
+- q: Can I type leading zeros in my answer?
+  a: Yes. The answer field accepts up to 8 leading zeros, so you can type 0101 if you like. The app checks the value of your answer, so leading zeros never make a correct answer wrong.
+- q: How many levels are there?
+  a: There are four difficulty levels, Beginner (1), Easy (2), Medium (3) and Hard (4). Questions get harder as you move up. Per Question 10s goes up to Level 3 (Medium). The other modes go up to Level 4 (Hard). Vs Computer has its own six levels, from Grasshopper to GLORY.
+- q: Which themes does the app have?
+  a: Three themes, Hacker (glowing green), Freeze (icy cyan) and Neon Mixtape (electric violet). Change the theme in Settings & Info.
+- q: Are my scores saved?
+  a: Your best score in each Single Player game and your Vs Computer progress are saved on your phone only. Training saves no score. Nothing is sent to any server of ours.
+- q: Does my progress sync between phones?
+  a: No. There are no accounts and no cloud save, so scores and Vs Computer progress stay on the phone. If you delete the app they are lost.
+- q: Does the screen stay on while I play?
+  a: Yes. The screen stays on during games and on result screens, and goes back to your normal screen timeout when you leave the game.
+- q: Does Binary Practice work in landscape or on tablets?
+  a: The app is portrait only. The layout adapts to larger screens such as tablets, in portrait.
+- q: Which languages does the app support?
+  a: English only for now.
+- q: Does Binary Practice collect my data?
+  a: The developer does not collect your name, email or any account data, because there are no accounts. Ads and anonymous app analytics follow your consent choice, and Google (AdMob and Firebase) may collect device information as described in the privacy policy. In regions where consent is required, the app asks for it first, and you can change it later in Privacy options.
+- q: How do I contact the developer?
+  a: Write to aimvnr.developers@gmail.com.

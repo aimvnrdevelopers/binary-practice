@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aimvnrdevelopers.github.io/binary-practice/sitemap.xml

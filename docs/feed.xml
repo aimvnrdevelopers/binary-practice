@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Binary Practice blog</title>
+  <link href="https://aimvnrdevelopers.github.io/binary-practice/blog/"/>
+  <link rel="self" href="https://aimvnrdevelopers.github.io/binary-practice/feed.xml"/>
+  <id>https://aimvnrdevelopers.github.io/binary-practice/blog/</id>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <entry>
+    <title>A 10-minute daily plan for binary conversions</title>
+    <link href="https://aimvnrdevelopers.github.io/binary-practice/blog/ten-minute-practice-plan/"/>
+    <id>https://aimvnrdevelopers.github.io/binary-practice/blog/ten-minute-practice-plan/</id>
+    <published>2026-11-13T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>A simple 10-minute routine using Training, Minute Challenge and Questions Challenge in Binary Practice to get faster and more accurate at binary, octal and hex conversions.</summary>
+  </entry>
+</feed>

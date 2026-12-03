@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title_tag }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ page.canonical }}">
+<meta name="theme-color" content="#050b09">
+{% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{% endif %}{% if site.bing_site_verification %}<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+{% endif %}<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta property="og:type" content="{{ 'article' if page.is_article else 'website' }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ page.title_tag }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ page.canonical }}">
+<meta property="og:image" content="{{ site.site_url }}/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="{{ site.name }} blog" href="/feed.xml">
+<link rel="stylesheet" href="/css/style.css?v={{ css_version }}">
+{% if jsonld %}<script type="application/ld+json">{{ jsonld|safe }}</script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img src="/img/logo-96.png" width="36" height="36" alt="">{{ site.name }}</a>
+    <nav aria-label="Main">
+      <ul>
+        {% for item in nav %}
+        <li><a href="{{ item.url }}"{% if page.url.startswith(item.url) and item.url != '/' %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <a class="btn btn-small" href="{{ site.play_url }}" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">{{ site.name }}</p>
+      <p>{{ site.definition }}</p>
+      <p><a class="btn" href="{{ site.play_url }}" rel="noopener">Get it on Google Play</a></p>
+    </div>
+    <div>
+      <p class="footer-head">Explore</p>
+      <ul>
+        <li><a href="/how-it-works/">How it works</a></li>
+        <li><a href="/modes/">Game modes</a></li>
+        <li><a href="/learn/">Learn conversions</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+        <li><a href="/changelog/">Changelog</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">About</p>
+      <ul>
+        <li><a href="/about/">About &amp; contact</a></li>
+        <li><a href="{{ site.privacy_url }}" rel="noopener">Privacy Policy</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/feed.xml">Blog feed</a></li>
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <p>&copy; {{ site.last_updated.year }} {{ site.developer }}. {{ site.name }} is an Android app. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

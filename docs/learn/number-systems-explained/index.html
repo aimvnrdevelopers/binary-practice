@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number systems explained for beginners | Binary Practice</title>
+<meta name="description" content="What binary, octal, decimal and hexadecimal are, how place value works, and a table of 0 to 15 in all four number systems.">
+<link rel="canonical" href="https://aimvnrdevelopers.github.io/binary-practice/learn/number-systems-explained/">
+<meta name="theme-color" content="#050b09">
+<link rel="icon" type="image/png" sizes="32x32" href="/binary-practice/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/binary-practice/img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Binary Practice">
+<meta property="og:title" content="Number systems explained for beginners | Binary Practice">
+<meta property="og:description" content="What binary, octal, decimal and hexadecimal are, how place value works, and a table of 0 to 15 in all four number systems.">
+<meta property="og:url" content="https://aimvnrdevelopers.github.io/binary-practice/learn/number-systems-explained/">
+<meta property="og:image" content="https://aimvnrdevelopers.github.io/binary-practice/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="Binary Practice blog" href="/binary-practice/feed.xml">
+<link rel="stylesheet" href="/binary-practice/css/style.css?v=abb59f6c">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Number systems explained for beginners",
+      "description": "What binary, octal, decimal and hexadecimal are, how place value works, and a table of 0 to 15 in all four number systems.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "mainEntityOfPage": "https://aimvnrdevelopers.github.io/binary-practice/learn/number-systems-explained/",
+      "image": "https://aimvnrdevelopers.github.io/binary-practice/img/og-image.png",
+      "author": {
+        "@type": "Organization",
+        "name": "AIM-VNR"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AIM-VNR"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aimvnrdevelopers.github.io/binary-practice/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Learn number system conversions",
+          "item": "https://aimvnrdevelopers.github.io/binary-practice/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Number systems explained for beginners",
+          "item": "https://aimvnrdevelopers.github.io/binary-practice/learn/number-systems-explained/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/binary-practice/"><img src="/binary-practice/img/logo-96.png" width="36" height="36" alt="">Binary Practice</a>
+    <nav aria-label="Main">
+      <ul>
+        
+        <li><a href="/binary-practice/modes/">Modes</a></li>
+        
+        <li><a href="/binary-practice/how-it-works/">How it works</a></li>
+        
+        <li><a href="/binary-practice/learn/" aria-current="page">Learn</a></li>
+        
+        <li><a href="/binary-practice/faq/">FAQ</a></li>
+        
+        <li><a href="/binary-practice/blog/">Blog</a></li>
+        
+      </ul>
+    </nav>
+    <a class="btn btn-small" href="https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap narrow">
+  
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      
+      <li><a href="/binary-practice/">Home</a></li>
+      
+      <li><a href="/binary-practice/learn/">Learn number system conversions</a></li>
+      
+      <li><span aria-current="page">Number systems explained for beginners</span></li>
+      
+    </ol>
+  </nav>
+  
+  <article class="prose">
+    <h1>Number systems explained for beginners</h1>
+    
+    <p class="meta">By AIM-VNR &middot; Updated <time datetime="2026-12-02">2 December 2026</time></p>
+    
+    <p>A number system is a way of writing numbers using a fixed set of digits. The number of digits is called the <strong>base</strong> or <strong>radix</strong>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Base</th>
+<th>Digits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Binary</td>
+<td>2</td>
+<td>0, 1</td>
+</tr>
+<tr>
+<td>Octal</td>
+<td>8</td>
+<td>0 to 7</td>
+</tr>
+<tr>
+<td>Decimal</td>
+<td>10</td>
+<td>0 to 9</td>
+</tr>
+<tr>
+<td>Hexadecimal</td>
+<td>16</td>
+<td>0 to 9, A to F</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="place-value">Place value</h2>
+<p>Every digit is worth its value times a power of the base. In decimal, 345 means 3 x 100 + 4 x 10 + 5 x 1. In binary the places from the right are 1, 2, 4, 8, 16 and so on, so 1011 means 8 + 0 + 2 + 1 = 11.</p>
+<h2 id="why-computers-use-binary-octal-and-hex">Why computers use binary, octal and hex</h2>
+<p>Computers store everything as bits, which are 0 or 1. Long binary numbers are hard to read, so people group bits: 3 bits make one octal digit, and 4 bits make one hexadecimal digit. That is why hex and octal are short ways to write binary.</p>
+<h2 id="0-to-15-in-all-four-systems">0 to 15 in all four systems</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Decimal</th>
+<th>Binary</th>
+<th>Octal</th>
+<th>Hex</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0000</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0001</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0010</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0011</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0100</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>0101</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>0110</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>7</td>
+<td>0111</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>8</td>
+<td>1000</td>
+<td>10</td>
+<td>8</td>
+</tr>
+<tr>
+<td>9</td>
+<td>1001</td>
+<td>11</td>
+<td>9</td>
+</tr>
+<tr>
+<td>10</td>
+<td>1010</td>
+<td>12</td>
+<td>A</td>
+</tr>
+<tr>
+<td>11</td>
+<td>1011</td>
+<td>13</td>
+<td>B</td>
+</tr>
+<tr>
+<td>12</td>
+<td>1100</td>
+<td>14</td>
+<td>C</td>
+</tr>
+<tr>
+<td>13</td>
+<td>1101</td>
+<td>15</td>
+<td>D</td>
+</tr>
+<tr>
+<td>14</td>
+<td>1110</td>
+<td>16</td>
+<td>E</td>
+</tr>
+<tr>
+<td>15</td>
+<td>1111</td>
+<td>17</td>
+<td>F</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next: <a href="/binary-practice/learn/binary-to-decimal/">binary to decimal</a>, <a href="/binary-practice/learn/binary-to-hex/">binary to hex</a> and <a href="/binary-practice/learn/octal-and-binary/">octal and binary</a>.</p>
+    
+    
+  </article>
+  
+  <aside class="cta">
+    <p><strong>Practise it in Binary Practice.</strong> Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice" rel="noopener">Get it on Google Play</a></p>
+  </aside>
+  
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Binary Practice</p>
+      <p>Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal.</p>
+      <p><a class="btn" href="https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice" rel="noopener">Get it on Google Play</a></p>
+    </div>
+    <div>
+      <p class="footer-head">Explore</p>
+      <ul>
+        <li><a href="/binary-practice/how-it-works/">How it works</a></li>
+        <li><a href="/binary-practice/modes/">Game modes</a></li>
+        <li><a href="/binary-practice/learn/">Learn conversions</a></li>
+        <li><a href="/binary-practice/faq/">FAQ</a></li>
+        <li><a href="/binary-practice/glossary/">Glossary</a></li>
+        <li><a href="/binary-practice/changelog/">Changelog</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">About</p>
+      <ul>
+        <li><a href="/binary-practice/about/">About &amp; contact</a></li>
+        <li><a href="https://aimvnrdevelopers.github.io/aim-vnr-legal/binary-practice/privacy-policy.html" rel="noopener">Privacy Policy</a></li>
+        <li><a href="/binary-practice/blog/">Blog</a></li>
+        <li><a href="/binary-practice/feed.xml">Blog feed</a></li>
+        <li><a href="mailto:aimvnr.developers@gmail.com">aimvnr.developers@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <p>&copy; 2026 AIM-VNR. Binary Practice is an Android app. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

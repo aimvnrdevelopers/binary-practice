@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Converting between octal and binary | Binary Practice</title>
+<meta name="description" content="Convert octal to binary and binary to octal by using groups of 3 bits. Worked examples with 745, 101110 and 1101011. Practise in Binary Practice.">
+<link rel="canonical" href="https://aimvnrdevelopers.github.io/binary-practice/learn/octal-and-binary/">
+<meta name="theme-color" content="#050b09">
+<link rel="icon" type="image/png" sizes="32x32" href="/binary-practice/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/binary-practice/img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Binary Practice">
+<meta property="og:title" content="Converting between octal and binary | Binary Practice">
+<meta property="og:description" content="Convert octal to binary and binary to octal by using groups of 3 bits. Worked examples with 745, 101110 and 1101011. Practise in Binary Practice.">
+<meta property="og:url" content="https://aimvnrdevelopers.github.io/binary-practice/learn/octal-and-binary/">
+<meta property="og:image" content="https://aimvnrdevelopers.github.io/binary-practice/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="Binary Practice blog" href="/binary-practice/feed.xml">
+<link rel="stylesheet" href="/binary-practice/css/style.css?v=abb59f6c">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Converting between octal and binary",
+      "description": "Convert octal to binary and binary to octal by using groups of 3 bits. Worked examples with 745, 101110 and 1101011. Practise in Binary Practice.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "mainEntityOfPage": "https://aimvnrdevelopers.github.io/binary-practice/learn/octal-and-binary/",
+      "image": "https://aimvnrdevelopers.github.io/binary-practice/img/og-image.png",
+      "author": {
+        "@type": "Organization",
+        "name": "AIM-VNR"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AIM-VNR"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aimvnrdevelopers.github.io/binary-practice/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Learn number system conversions",
+          "item": "https://aimvnrdevelopers.github.io/binary-practice/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Converting between octal and binary",
+          "item": "https://aimvnrdevelopers.github.io/binary-practice/learn/octal-and-binary/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/binary-practice/"><img src="/binary-practice/img/logo-96.png" width="36" height="36" alt="">Binary Practice</a>
+    <nav aria-label="Main">
+      <ul>
+        
+        <li><a href="/binary-practice/modes/">Modes</a></li>
+        
+        <li><a href="/binary-practice/how-it-works/">How it works</a></li>
+        
+        <li><a href="/binary-practice/learn/" aria-current="page">Learn</a></li>
+        
+        <li><a href="/binary-practice/faq/">FAQ</a></li>
+        
+        <li><a href="/binary-practice/blog/">Blog</a></li>
+        
+      </ul>
+    </nav>
+    <a class="btn btn-small" href="https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice" rel="noopener">Get the app</a>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap narrow">
+  
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      
+      <li><a href="/binary-practice/">Home</a></li>
+      
+      <li><a href="/binary-practice/learn/">Learn number system conversions</a></li>
+      
+      <li><span aria-current="page">Converting between octal and binary</span></li>
+      
+    </ol>
+  </nav>
+  
+  <article class="prose">
+    <h1>Converting between octal and binary</h1>
+    
+    <p class="meta">By AIM-VNR &middot; Updated <time datetime="2026-12-02">2 December 2026</time></p>
+    
+    <p>One octal digit is exactly 3 bits, so converting between octal and binary is a matter of grouping.</p>
+<h2 id="octal-to-binary">Octal to binary</h2>
+<p>Write each octal digit as 3 bits.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Octal</th>
+<th>Bits</th>
+<th>Octal</th>
+<th>Bits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>000</td>
+<td>4</td>
+<td>100</td>
+</tr>
+<tr>
+<td>1</td>
+<td>001</td>
+<td>5</td>
+<td>101</td>
+</tr>
+<tr>
+<td>2</td>
+<td>010</td>
+<td>6</td>
+<td>110</td>
+</tr>
+<tr>
+<td>3</td>
+<td>011</td>
+<td>7</td>
+<td>111</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Example: 745.</strong> 7 is 111, 4 is 100, 5 is 101. The answer is <strong>111100101</strong>.</p>
+<h2 id="binary-to-octal">Binary to octal</h2>
+<p>Split the bits into groups of 3 from the right, adding leading zeros to the left group if needed, then write one octal digit per group.</p>
+<p><strong>Example 1: 101110.</strong> Groups: 101 and 110. That is 5 and 6, so <strong>56</strong>.</p>
+<p><strong>Example 2: 1101011.</strong> Groups from the right: 011, 101 and 1. Pad the left group: 001. That gives 1, 5 and 3, so <strong>153</strong>.</p>
+<h2 id="check-with-decimal">Check with decimal</h2>
+<p>56 in octal is 5 x 8 + 6 = 46, and 101110 in binary is 32 + 8 + 4 + 2 = 46. They match.</p>
+<h2 id="practise-it">Practise it</h2>
+<p>In Binary Practice, open <a href="/binary-practice/modes/training/">Training</a> and choose binary to octal or octal to binary.</p>
+<p>Also see <a href="/binary-practice/learn/binary-to-hex/">binary to hexadecimal</a>, which groups bits in fours.</p>
+    
+    
+  </article>
+  
+  <aside class="cta">
+    <p><strong>Practise it in Binary Practice.</strong> Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice" rel="noopener">Get it on Google Play</a></p>
+  </aside>
+  
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Binary Practice</p>
+      <p>Binary Practice is a free Android game to practice converting numbers between binary, octal, decimal and hexadecimal.</p>
+      <p><a class="btn" href="https://play.google.com/store/apps/details?id=in.aimvnr.binary_practice" rel="noopener">Get it on Google Play</a></p>
+    </div>
+    <div>
+      <p class="footer-head">Explore</p>
+      <ul>
+        <li><a href="/binary-practice/how-it-works/">How it works</a></li>
+        <li><a href="/binary-practice/modes/">Game modes</a></li>
+        <li><a href="/binary-practice/learn/">Learn conversions</a></li>
+        <li><a href="/binary-practice/faq/">FAQ</a></li>
+        <li><a href="/binary-practice/glossary/">Glossary</a></li>
+        <li><a href="/binary-practice/changelog/">Changelog</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">About</p>
+      <ul>
+        <li><a href="/binary-practice/about/">About &amp; contact</a></li>
+        <li><a href="https://aimvnrdevelopers.github.io/aim-vnr-legal/binary-practice/privacy-policy.html" rel="noopener">Privacy Policy</a></li>
+        <li><a href="/binary-practice/blog/">Blog</a></li>
+        <li><a href="/binary-practice/feed.xml">Blog feed</a></li>
+        <li><a href="mailto:aimvnr.developers@gmail.com">aimvnr.developers@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <p>&copy; 2026 AIM-VNR. Binary Practice is an Android app. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap narrow">
+  {% if crumbs %}
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      {% for c in crumbs %}
+      <li>{% if not loop.last %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span aria-current="page">{{ c.name }}</span>{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </nav>
+  {% endif %}
+  <article class="prose">
+    <h1>{{ page.title }}</h1>
+    {% if page.is_article %}
+    <p class="meta">By {{ site.developer }} &middot; Updated <time datetime="{{ page.updated.isoformat() }}">{{ page.updated.strftime('%d %B %Y').lstrip('0') }}</time></p>
+    {% endif %}
+    {{ page.body_html|safe }}
+    {% if children %}
+    <ul class="cards">
+      {% for c in children %}
+      <li class="card"><a href="{{ c.url }}"><strong>{{ c.title }}</strong></a><span>{{ c.summary or c.description }}</span></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    {% if faq_items %}
+    <section class="faq">
+      {% for q in faq_items %}
+      <h2 id="{{ q.id }}">{{ q.q }}</h2>
+      <p>{{ q.a }}</p>
+      {% endfor %}
+    </section>
+    {% endif %}
+  </article>
+  {% if page.is_article or page.section == 'modes' %}
+  <aside class="cta">
+    <p><strong>Practise it in {{ site.name }}.</strong> {{ site.definition }}</p>
+    <p><a class="btn" href="{{ site.play_url }}" rel="noopener">Get it on Google Play</a></p>
+  </aside>
+  {% endif %}
+</div>
+{% endblock %}
